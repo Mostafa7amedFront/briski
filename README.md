@@ -1,6 +1,6 @@
 <div align="center" dir="rtl">
 
-<img src="docs/mockups/logo-wine.png" width="240" alt="بريسكي | BRISKI" />
+<img src="mockups/logo-wine.png" width="240" alt="بريسكي | BRISKI" />
 
 ### منيو أونلاين · كاشير · دليفري · لوحة تحكم — نظام واحد لأربع تطبيقات
 
